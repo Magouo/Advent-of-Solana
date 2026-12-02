@@ -11,7 +11,7 @@
 
 | Day | Topic | Key Concepts | Folder |
 | :-: | :--- | :--- | :--- |
-| **01** | The North Pole Runs on Solana | `declare_id!`, `#[program]`, `Context`, `msg!`
+| **01** | The North Pole Runs on Solana | `declare_id!`, `#[program]`, `Context`, `msg!`| [Day 1](https://github.com/Magouo/Advent-of-Solana/blob/main/Day%201/Description.md) |
 | **02** | Santa's Gift Counter | `#[account]`, `init`, `payer`, `InitSpace`, `System`
 | **03** | *Coming Dec 3* | — | — |
 
