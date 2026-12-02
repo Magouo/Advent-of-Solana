@@ -2,7 +2,7 @@
 
 Welcome to Day 1 of **Advent of Solana**. Today runs completely in your browser—no local installation required.
 
-**Starter code & test:** [Open in Solana Playground]([]https://t.co/DhmL57WTw9)
+**Starter code & test:** [Open in Solana Playground](https://t.co/DhmL57WTw9)
 
 ---
 
@@ -23,5 +23,5 @@ Help Santa send his first on-chain greeting to Mrs. Claus:
    - Use `msg!` to log: `Hello <name>! The North Pole is on-chain.`
 3. Connect the Playground wallet (bottom-left corner) and fund it with Devnet SOL if your balance is `0`:
    - Run `solana airdrop 2` in the bottom terminal (check with `solana balance`).
-   - *Fallback:* If the terminal hits a Devnet rate limit, copy your wallet address (`solana address`) and request Devnet SOL at [faucet.solana.com]([]https://faucet.solana.com/) if your balance is `0`.
+   - *Fallback:* If the terminal hits a Devnet rate limit, copy your wallet address (`solana address`) and request Devnet SOL at [faucet.solana.com](https://faucet.solana.com/) if your balance is `0`.
 4. Click **Build** → **Deploy** → **Test**.
